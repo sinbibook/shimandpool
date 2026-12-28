@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "version": "1.45.0",
-    "generatedAt": "2026-12-11T02:56:49.267418615Z",
+    "version": "1.46.0",
+    "generatedAt": "2026-12-28T06:49:08.384353098Z",
     "templateType": "full_banner_slider_flat",
     "propertyId": "01a15251-f6f7-71e4-a41b-457071d9c652",
     "homepageId": "01a1a99e-d098-7973-8d25-24f6c241a467"
   },
   "property": {
     "id": "01a15251-f6f7-71e4-a41b-457071d9c652",
-    "name": "경주 쉼앤풀 독채 풀빌라 펜션",
+    "name": "경주 쉼앤풀 독채 펜션",
     "nameEn": "Gyeongju Rest & Pool Pension",
     "description": "고즈넉한 경주의 자연 풍경 속에서 프라이빗한 단독 풀빌라와 온전한 휴식을 누리며 잊지 못할 특별한 추억을 만들어가는 경주 쉼앤풀 펜션입니다.",
     "subtitle": "",
@@ -27,7 +27,7 @@
     "province": "도/시",
     "city": "시/군/구",
     "domain": "shimandpool.kr",
-    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/13688",
+    "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1793809",
     "ybsId": "82009",
     "tripPropertyId": "13688",
     "partnerType": "distributor_b",
@@ -1793,7 +1793,7 @@
                 "description": ""
               },
               "essence": {
-                "title": "경주의 한적한 풍경 속에 자리한 독채 펜션, 경주 쉼앤풀 독채 풀빌라 펜션입니다. 소중한 사람들과 편히 모일 수 있는 이곳에서 평소보다 조금 더 긴 저녁, 조금 더 느린 아침을 맞이해 보세요.",
+                "title": "경주의 한적한 풍경 속에 자리한 독채 펜션, 경주 쉼앤풀 독채 펜션입니다. 소중한 사람들과 편히 모일 수 있는 이곳에서 평소보다 조금 더 긴 저녁, 조금 더 느린 아침을 맞이해 보세요.",
                 "images": [
                   {
                     "id": "01a1a9c3-43c6-766c-a902-9f80165ce7d8",
@@ -2200,7 +2200,7 @@
         }
       },
       "property": {
-        "name": "경주 쉼앤풀 독채 풀빌라 펜션",
+        "name": "경주 쉼앤풀 독채 펜션",
         "images": [
           {
             "id": "01a1a9aa-ae16-70de-b09c-c6343a2adf24",
